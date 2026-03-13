@@ -1,0 +1,85 @@
+button {
+  border: 1px solid #444;
+  margin: 5px 0 5px 0;
+  padding: 10px;
+  margin: 10px;
+  background-color: #6c5ce7; /* Purple */
+  color: white;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+}
+
+button:hover {
+  border: 1px solid #444;
+  margin: 5px 0 5px 0;
+  padding: 10px;
+  background-color: #fd9644; /* Orange */
+  color: white;
+}
+
+#BTNsubm {
+  background-color: #00b894; /* Mint */
+  color: white;
+  border-radius: 5px;
+}
+
+#delBTN {
+  background-color: #d63031; /* Dark red */
+  color: white;
+  border-radius: 5px;
+}
+
+button[type="button"] {
+  background-color: #2d3436; /* Graphite */
+  color: white;
+  border-radius: 5px;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  text-decoration: none;
+  color: #333;
+}
+body {
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.menu {
+  display: flex;
+  padding: 5px 100px;
+  color: #fff;
+}
+.menu * {
+  width: 100%;
+}
+.elemString {
+  text-align: left;
+  display: flex;
+  border: 1px solid #ccc;
+  margin: 5px 0 5px 0;
+  padding: 10px;
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+.elemString:hover {
+  border: 1px solid #ccc;
+  margin: 5px 0 5px 0;
+  padding: 10px;
+  background-color: #f0f0f0;
+}
+.elem {
+  flex: content;
+}
+
+ul {
+  max-height: 300px; 
+  overflow-y: auto; 
+  border: 1px solid #ccc;
+  list-style-type: none;
+  margin: 0px;
+  padding: 10px;
+  background-color: #fff;
+  border-radius: 15px;
+}
